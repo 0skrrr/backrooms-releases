@@ -15,7 +15,7 @@ Under your world there is another world, and under that one another, without end
 | Fabric, Quilt | `backrooms-fabric-….jar` |
 | NeoForge | `backrooms-neoforge-….jar` |
 
-The mod needs Minecraft 26.1 and Java 25. On a server, install it on the server and on every player's game.
+Take the file with your Minecraft version in its name: 26.1, 26.3 or 26.4 (also for 26.4.1). The mod needs Java 25. On Minecraft 26.3 and 26.4, Fabric needs Fabric Loader 0.20.1 or newer. On a server, install it on the server and on every player's game, in the same version.
 
 ## Licence
 
